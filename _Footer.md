@@ -1,1 +1,1 @@
-test
+privet sinok
