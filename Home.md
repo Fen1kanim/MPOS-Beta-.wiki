@@ -9,10 +9,10 @@ this is the list of commands:
 2. date: when ran shows the date
 3. time: when ran shows the time
 4. calc: a calculator built into the great OS
-   -> first number: the first number you want in your calculation(for example 5)
-   -> second number: the second number you want in your calculation(for example 3)
-   -> operator: accepts +(plus) -(minus) *(multiply) and /(divide).
-   -> after giving these values to the program the program will give the result
+   * -> first number: the first number you want in your calculation(for example 5)
+   * -> second number: the second number you want in your calculation(for example 3)
+   * -> operator: accepts +(plus) -(minus) *(multiply) and /(divide).
+   * -> after giving these values to the program the program will give the result
 5. exit: exits the great OS
 6. clear, cls: clears the terminal
 7. hi: Just say hi! Be polite, i spend around 2 weeks for this shit
