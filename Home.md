@@ -19,3 +19,5 @@ this is the list of commands:
 8. open: everything you write there will be sent to the terminal
 9. whoami: shows you who you are
 10. delete: deletes your account
+11. uranium: irradiates you
+12. game: opens game menu
